@@ -4,12 +4,13 @@
 	import PageContainer from '$lib/components/ui/PageContainer.svelte';
 	import SectionHeading from '$lib/components/ui/SectionHeading.svelte';
 	import { defaultPackageId } from '$lib/data/pricing';
-	import { pageTitle } from '$lib/data/site';
+	import PageMeta from '$lib/components/PageMeta.svelte';
 </script>
 
-<svelte:head>
-	<title>{pageTitle('Pricing')}</title>
-</svelte:head>
+<PageMeta
+	title="Chicago Photography Packages and Pricing | Ilayda Turkmen"
+	description="Compare wedding, engagement, couples and family photography packages in Chicago, including coverage, edited photo counts and delivery times."
+/>
 
 <PageContainer>
 	<SectionHeading

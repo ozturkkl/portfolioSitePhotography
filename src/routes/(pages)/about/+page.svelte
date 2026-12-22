@@ -3,15 +3,17 @@
 	import PageContainer from '$lib/components/ui/PageContainer.svelte';
 	import SectionHeading from '$lib/components/ui/SectionHeading.svelte';
 	import { media } from '$lib/data/media';
-	import { pageTitle, site } from '$lib/data/site';
+	import PageMeta from '$lib/components/PageMeta.svelte';
+	import { site } from '$lib/data/site';
 	import { staticSrc } from '$lib/utils/static-src';
 
 	const lastParagraphIndex = site.about.paragraphs.length - 1;
 </script>
 
-<svelte:head>
-	<title>{pageTitle('About')}</title>
-</svelte:head>
+<PageMeta
+	title="About Ilayda Turkmen | Chicago Photographer"
+	description="Meet Ilayda Turkmen, a Chicago photographer whose approach to candid portraits grew from photographing everyday life on the streets of New York."
+/>
 
 <PageContainer>
 	<SectionHeading title={site.about.greeting} />

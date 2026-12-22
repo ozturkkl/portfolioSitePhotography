@@ -5,7 +5,7 @@
 	import PageContainer from '$lib/components/ui/PageContainer.svelte';
 	import SectionHeading from '$lib/components/ui/SectionHeading.svelte';
 	import { media } from '$lib/data/media';
-	import { pageTitle } from '$lib/data/site';
+	import PageMeta from '$lib/components/PageMeta.svelte';
 
 	const categories = media.portfolio.categories;
 	const defaultCategory = categories[0] ?? '';
@@ -54,9 +54,10 @@
 	}
 </script>
 
-<svelte:head>
-	<title>{pageTitle('Portfolio')}</title>
-</svelte:head>
+<PageMeta
+	title="Photography Portfolio | Ilayda Turkmen"
+	description="Browse couples photography, street scenes, everyday moments and self-portraits by Chicago photographer Ilayda Turkmen."
+/>
 
 <PageContainer>
 	<SectionHeading title="A collection of stories" />

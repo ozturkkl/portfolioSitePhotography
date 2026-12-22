@@ -13,7 +13,8 @@
 		isPackageSelectionId,
 		pricingPackages
 	} from '$lib/data/pricing';
-	import { pageTitle, site } from '$lib/data/site';
+	import PageMeta from '$lib/components/PageMeta.svelte';
+	import { site } from '$lib/data/site';
 
 	const draftKey = 'ilaydaturkmen-contact-draft';
 	const limits = { name: 100, email: 254, message: 2000 } as const;
@@ -148,9 +149,10 @@
 	}
 </script>
 
-<svelte:head>
-	<title>{pageTitle('Contact')}</title>
-</svelte:head>
+<PageMeta
+	title="Contact Ilayda Turkmen | Chicago Photography"
+	description="Inquire about a wedding, engagement, couples or family session with Ilayda Turkmen in Chicago, or get in touch about a custom photography package."
+/>
 
 <PageContainer width="narrow">
 	<SectionHeading

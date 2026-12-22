@@ -1,4 +1,6 @@
 export const site = {
+	url: 'https://ilaydaturkmen.com',
+	photographyName: 'Ilayda Turkmen Photography',
 	name: 'Ilayda Turkmen',
 	brandName: 'ilayda turkmen',
 	headline: 'Your story captured with passion',

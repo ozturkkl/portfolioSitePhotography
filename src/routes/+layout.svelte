@@ -1,15 +1,14 @@
 <script lang="ts">
 	import '../app.css';
-	import favicon from '$lib/assets/favicon.svg';
+	import { staticSrc } from '$lib/utils/static-src';
 	import Footer from '$lib/components/layout/Footer.svelte';
 	import Header from '$lib/components/layout/Header.svelte';
-	import { site } from '$lib/data/site';
 
 	let { children } = $props();
 </script>
 
 <svelte:head>
-	<link rel="icon" href={favicon} />
+	<link rel="icon" type="image/png" sizes="96x96" href={staticSrc('/favicon.png')} />
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 	<link rel="preconnect" href="https://fonts.cdnfonts.com" crossorigin="anonymous" />
@@ -18,7 +17,6 @@
 		rel="stylesheet"
 	/>
 	<link href="https://fonts.cdnfonts.com/css/perandory" rel="stylesheet" />
-	<meta name="description" content={site.headline} />
 </svelte:head>
 
 <div class="flex min-h-svh flex-col">
