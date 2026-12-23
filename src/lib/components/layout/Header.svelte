@@ -15,7 +15,8 @@
 	}
 
 	function isActive(href: (typeof navLinks)[number]['href']) {
-		return pathname === resolve(href);
+		const path = resolve(href);
+		return pathname === path || pathname.startsWith(path + '/');
 	}
 
 	function navLinkClass(href: (typeof navLinks)[number]['href']) {
